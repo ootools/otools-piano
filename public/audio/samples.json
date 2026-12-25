@@ -1,0 +1,313 @@
+{
+  "source": "https://github.com/tambien/Piano",
+  "commit": "0cd2c034f820c53e83ab22f5c13bd490b9e4de85",
+  "author": "Alexander Holm",
+  "instrument": "Salamander Grand Piano v3 (Yamaha C5)",
+  "license": "CC-BY-3.0",
+  "velocityLayers": [
+    6,
+    12
+  ],
+  "files": [
+    {
+      "name": "A0v12.mp3",
+      "bytes": 331519,
+      "sha256": "0a8bee1b5bc921e112027e73f1e485b327925a112f36406509b8bdaf0d9a7f8b"
+    },
+    {
+      "name": "A0v6.mp3",
+      "bytes": 310664,
+      "sha256": "35e856fc8fe9444769f6f302e2b03b38ef4e07cd5d9230dbdeaf5d980e441c99"
+    },
+    {
+      "name": "A1v12.mp3",
+      "bytes": 308622,
+      "sha256": "58b3f31165855753db4caa7cfbe32bf82cd3797a0999f881c9cff6f08138ac35"
+    },
+    {
+      "name": "A1v6.mp3",
+      "bytes": 319436,
+      "sha256": "65097436797c02006b419d89b62345fdb6476a4e0148792db348a61c720ed2fb"
+    },
+    {
+      "name": "A2v12.mp3",
+      "bytes": 243365,
+      "sha256": "13f91456be4c92c6547d40423a6d7a543b1230cbd8eda6988116f4a18e93d8c2"
+    },
+    {
+      "name": "A2v6.mp3",
+      "bytes": 237416,
+      "sha256": "890c12d473b169f791d49c16713cc9728f9300eb3cf06d1218ece2758f171ec9"
+    },
+    {
+      "name": "A3v12.mp3",
+      "bytes": 226031,
+      "sha256": "6e9053f7e2c21c77418bc2e39ccbd26a6847bb5be580aceb35ed0055a48e2753"
+    },
+    {
+      "name": "A3v6.mp3",
+      "bytes": 229050,
+      "sha256": "2b4efdd036f57dab76eea72470a49bedb41e0ef7031aba1c18052653991b481f"
+    },
+    {
+      "name": "A4v12.mp3",
+      "bytes": 176099,
+      "sha256": "7ad2ad6dd941d371bb44bed8470121a12cc08d6bb8f46ae5663a486d9ddfc6d0"
+    },
+    {
+      "name": "A4v6.mp3",
+      "bytes": 171266,
+      "sha256": "a5811a5e1f4120b74c565c962919518399ae59807ad2083db99122a5e9e82699"
+    },
+    {
+      "name": "A5v12.mp3",
+      "bytes": 133201,
+      "sha256": "45e844889af7932126d85b2bb8fadf6ca2e84d8ad99452e3de1e74016313248f"
+    },
+    {
+      "name": "A5v6.mp3",
+      "bytes": 127661,
+      "sha256": "d0db825baf91f84cec2eecbbce43a34d27fe7bf05dee07d6b55825db0a2bb64c"
+    },
+    {
+      "name": "A6v12.mp3",
+      "bytes": 77883,
+      "sha256": "1f0212ec592b0cba11249eee806330635f74202cdfc8d27a77e8685ede0a1c93"
+    },
+    {
+      "name": "A6v6.mp3",
+      "bytes": 72958,
+      "sha256": "458337208a045b0e59271d9ff2bc7001871303ea160c8d1850bcc8db097fb911"
+    },
+    {
+      "name": "A7v12.mp3",
+      "bytes": 42911,
+      "sha256": "e05ba9ce9b4ea024214ce272b800296c5d298fe69c9ba17ad22a2c8827b749e3"
+    },
+    {
+      "name": "A7v6.mp3",
+      "bytes": 41820,
+      "sha256": "ac9ddb4827d3d91e9c9bf189582cbe05990f401baeff7665469ac46bd8c94926"
+    },
+    {
+      "name": "C1v12.mp3",
+      "bytes": 292774,
+      "sha256": "aea6e15c42c86a35280929bfdc0cc41d5cfaafc207b1a69f23a94cb18eaa7e01"
+    },
+    {
+      "name": "C1v6.mp3",
+      "bytes": 290938,
+      "sha256": "c694f63ca970b384bee9f840a7a050a2560dac94bb4e6e245c231e395eab4ee8"
+    },
+    {
+      "name": "C2v12.mp3",
+      "bytes": 317506,
+      "sha256": "856dd9af0aece4a12af5e94e6ee8558369eee5092a3fccd4099382df31c428b6"
+    },
+    {
+      "name": "C2v6.mp3",
+      "bytes": 310522,
+      "sha256": "a0764d5dc352b77a7aebe6a953c84cfd7cc1d15bd3271cbd2eed423aed0f68d6"
+    },
+    {
+      "name": "C3v12.mp3",
+      "bytes": 211294,
+      "sha256": "076b5a1f826c8c5d8a420a60f2cc278d8922fbafe5efd3b20f201c079616e71b"
+    },
+    {
+      "name": "C3v6.mp3",
+      "bytes": 214977,
+      "sha256": "ee944d125763e9d8e6f36342f0c57d8694118cc983460d05fd26f72982e8176f"
+    },
+    {
+      "name": "C4v12.mp3",
+      "bytes": 211701,
+      "sha256": "3f7729833927fe384bc0ab786f35bc1297fbe07e73a8fc46da8991cfb80d22a1"
+    },
+    {
+      "name": "C4v6.mp3",
+      "bytes": 215796,
+      "sha256": "8786c252f83d053be0f66e58b01854e4b01c1f7890076a8d10c77e9b63fec71d"
+    },
+    {
+      "name": "C5v12.mp3",
+      "bytes": 179121,
+      "sha256": "57aeb3229caf6a9d920d6a0b84b1ea70fe2d2608bce18bd2c8d379a367381f6f"
+    },
+    {
+      "name": "C5v6.mp3",
+      "bytes": 172057,
+      "sha256": "8e8c4b3dc74df6bb92391648ead9a82dee849d5bdeda0f8f8b029bacc6d72ed1"
+    },
+    {
+      "name": "C6v12.mp3",
+      "bytes": 98139,
+      "sha256": "1068dbb07020cbe5f97b8bcd9a1380f3bb9b84bc6dcf98f54416316774d1b0ce"
+    },
+    {
+      "name": "C6v6.mp3",
+      "bytes": 92087,
+      "sha256": "099d25d45a747ae2e8d1d2076cc3f6e4f6bed7bf2479312b1ce8c9952e657726"
+    },
+    {
+      "name": "C7v12.mp3",
+      "bytes": 54302,
+      "sha256": "ecd11a62cb895936b2d2dfee6c63171f2fbd8de4d99225fdbe0e60b015985edc"
+    },
+    {
+      "name": "C7v6.mp3",
+      "bytes": 48907,
+      "sha256": "77620d9ee890994441f408c4bf9640bca601786b9917e2bde76922e4a84c6846"
+    },
+    {
+      "name": "C8v12.mp3",
+      "bytes": 52219,
+      "sha256": "af0f8fb26bf2d771a94b6cde53236619ae08ff1a15594012a1efa0948f38e99a"
+    },
+    {
+      "name": "C8v6.mp3",
+      "bytes": 52531,
+      "sha256": "b0684eeb157445e196a37d109cff1bbdf4e36484952bca08a29a38763efe65f7"
+    },
+    {
+      "name": "Ds1v12.mp3",
+      "bytes": 347938,
+      "sha256": "29d33d02e49927d1a5e58eb9e252c5a2c1e086966a00aab65dd8fd17aa90d7b3"
+    },
+    {
+      "name": "Ds1v6.mp3",
+      "bytes": 340726,
+      "sha256": "7f1e1bf6ef1973e967bf2a4001d2429115bdfb022705136bd93c546895de0ae9"
+    },
+    {
+      "name": "Ds2v12.mp3",
+      "bytes": 317521,
+      "sha256": "0c80b9a294b0f60bf1b8effa025ac526d3a37c5eb16d37ff3c68bf7dd7f66fa4"
+    },
+    {
+      "name": "Ds2v6.mp3",
+      "bytes": 319103,
+      "sha256": "3b17b51609d95d6cfe28cb7774a90d77f245b4fda17d237fadc448e9248d7857"
+    },
+    {
+      "name": "Ds3v12.mp3",
+      "bytes": 221706,
+      "sha256": "8796d4ca13b9da4ba0518a951078e03834e5a5512b738e3f5067dd9246817e62"
+    },
+    {
+      "name": "Ds3v6.mp3",
+      "bytes": 220923,
+      "sha256": "786568c6f569ebc2685beb83aef8e40886e98357285a80dfb411791889e3be65"
+    },
+    {
+      "name": "Ds4v12.mp3",
+      "bytes": 193316,
+      "sha256": "1c6c8ebcecd889566ada9c3a84a9476935e1310a5b9e6248c667efa267f05758"
+    },
+    {
+      "name": "Ds4v6.mp3",
+      "bytes": 181526,
+      "sha256": "23afa1f027396167f7411f6a044cd1f1dd688c67c424d9cf6d422b6b548a2196"
+    },
+    {
+      "name": "Ds5v12.mp3",
+      "bytes": 149336,
+      "sha256": "496a2a678c51d83eac78460646fcb1fda9d02f1bba6600e4f10026fcf02a6e26"
+    },
+    {
+      "name": "Ds5v6.mp3",
+      "bytes": 140737,
+      "sha256": "82fddf024c32a20607440516a57ab583f93b37ebc06442316e48c9378f0e05c6"
+    },
+    {
+      "name": "Ds6v12.mp3",
+      "bytes": 107155,
+      "sha256": "5b5f4b7b2b617df115bb09555dffd6deab4f251b13cc4cf53991544aabbfeb15"
+    },
+    {
+      "name": "Ds6v6.mp3",
+      "bytes": 100869,
+      "sha256": "7740c9967be9005da8cfeefb549c1f41e2abcf0c447bbf768924ce7664deae3f"
+    },
+    {
+      "name": "Ds7v12.mp3",
+      "bytes": 61397,
+      "sha256": "66a7c205dd30851eb49ba82c54be7e2db4fea592e63c143e6d114f5b6e4b3d4c"
+    },
+    {
+      "name": "Ds7v6.mp3",
+      "bytes": 55554,
+      "sha256": "2fff65f584d66373e77726bb154681ec001147cc94a1fc31c0077478be07554f"
+    },
+    {
+      "name": "Fs1v12.mp3",
+      "bytes": 307494,
+      "sha256": "06c1b11299e92b33b59ed84e6928f247354b1ca562ec758f4aa2d21ebaa02dd6"
+    },
+    {
+      "name": "Fs1v6.mp3",
+      "bytes": 301714,
+      "sha256": "b51c4e1536d0b1baf462d7c6b068a666d75ac0de6bf9df1a0c93f92f459a561d"
+    },
+    {
+      "name": "Fs2v12.mp3",
+      "bytes": 290613,
+      "sha256": "1f974f1461326de419d480d5b6528bfce0e75c9592491cf4816e7c8d1eb840fb"
+    },
+    {
+      "name": "Fs2v6.mp3",
+      "bytes": 290092,
+      "sha256": "4f5e3b04772c1b9bc552be719707d75d3ea36521b2e530ec50177129929ed15e"
+    },
+    {
+      "name": "Fs3v12.mp3",
+      "bytes": 229303,
+      "sha256": "49b40c17ffce779ce070d8de76f7ef7420bb9857883be18ec2e2672ce3997f69"
+    },
+    {
+      "name": "Fs3v6.mp3",
+      "bytes": 228785,
+      "sha256": "95559f20c32060d1e06ab21254dda05baea2e6e902d9f4a15e6eebac76f78862"
+    },
+    {
+      "name": "Fs4v12.mp3",
+      "bytes": 181844,
+      "sha256": "cb4e86e772ef58a695f6145cf557f3e67da335cc8ff5f279fedce0a2f46c8669"
+    },
+    {
+      "name": "Fs4v6.mp3",
+      "bytes": 171990,
+      "sha256": "95668f928f42238245449d22282adbe3d1234c9fad9aaf3774abda3c2607b8d7"
+    },
+    {
+      "name": "Fs5v12.mp3",
+      "bytes": 129406,
+      "sha256": "b9e2fbc22d5f9cf598e0493648282baf2a1dd4cfaf108ea4b30985eb4fb4de0f"
+    },
+    {
+      "name": "Fs5v6.mp3",
+      "bytes": 133073,
+      "sha256": "9b0a0a163af1cb2288a5b69865635a8886e54ee15a549043bd896e033e97f944"
+    },
+    {
+      "name": "Fs6v12.mp3",
+      "bytes": 88380,
+      "sha256": "3e1742a3bf71e532ea6054d926313230238317ae2602bf4d85e961ca915c7cc3"
+    },
+    {
+      "name": "Fs6v6.mp3",
+      "bytes": 83666,
+      "sha256": "339028a5a3db24dba003f792f0210e20d31d981e8b7f30fa4aeb4aeee700ee8e"
+    },
+    {
+      "name": "Fs7v12.mp3",
+      "bytes": 83978,
+      "sha256": "dfbeee41219bc5cbe2be4d20104ce6f439f98b2ba42c4f93874e9d74a6bbf896"
+    },
+    {
+      "name": "Fs7v6.mp3",
+      "bytes": 77350,
+      "sha256": "e7c39fb8d4fb3e960d4e248170b0496305a499b9c291f7dc616bc82b0f174b27"
+    }
+  ]
+}

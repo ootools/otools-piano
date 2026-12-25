@@ -1,0 +1,39 @@
+{
+  "name": "otools-piano",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An offline sampled piano for OTools, ported from Tone Piano.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 6685 --strictPort",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "preview": "node scripts/serve-dist.mjs 6686",
+    "test": "node --test --experimental-strip-types \"src/**/*.test.ts\" \"scripts/*.test.mjs\"",
+    "test:src": "node --test --experimental-strip-types \"src/**/*.test.ts\"",
+    "samples:sync": "node scripts/sync-samples.mjs",
+    "samples:verify": "node scripts/sync-samples.mjs --verify",
+    "pack": "npm run build && node scripts/pack-plugin.mjs && node scripts/verify-plugin.mjs",
+    "verify": "node scripts/verify-plugin.mjs"
+  },
+  "dependencies": {
+    "@tonejs/midi": "2.0.28",
+    "@tonejs/piano": "0.2.1",
+    "otools-plugin-sdk": "^0.4.2",
+    "tone": "14.9.17",
+    "vue": "3.5.27",
+    "webmidi": "2.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.8",
+    "@vitejs/plugin-vue": "5.2.4",
+    "jsdom": "26.1.0",
+    "typescript": "5.9.3",
+    "vite": "6.4.1",
+    "vue-tsc": "3.3.11"
+  }
+}
