@@ -43,3 +43,9 @@ npm run preview          # 生产预览 http://127.0.0.1:6686
 生成单个跨平台前端 `.oplg`，没有 native、sidecar 或外部音源依赖。兼容性取决于宿主 WebView 的 Web Audio 和 MP3 支持。验证范围与待实机检查项见 [docs/VERIFICATION.md](docs/VERIFICATION.md)。
 
 插件代码采用 [MIT](LICENSE)；采样为 Alexander Holm 的 CC BY 3.0 作品，详见 [移植记录](UPSTREAM.md) 与 [第三方声明](THIRD_PARTY_NOTICES.md)。
+
+## 发布
+
+[GitHub Releases](https://github.com/ootools/otools-piano/releases) 提供安装包与 `SHA256SUMS`。将 `plugin.json`、`package.json` 和锁文件的版本同步后推送 `v<版本>` 标签，`release-plugin` 会检查版本、运行测试、校验采样、构建单合包并创建 Release。仓库变量 `OTOOLS_PUBLISH_MARKET=true` 时使用 `release` 环境的 `XYCLOUD_PAT` 同步市场。
+
+补发时手动运行该工作流，`release_tag` 填已有版本标签，取消 `dry_run` 并按需勾选 `publish_market`。不要移动已发布的标签。发布脚本和测试移植自 `ootools/otools-zitext`，不打入插件。
